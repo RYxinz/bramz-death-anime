@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRAMZS | Anime Death List</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #300000, #050000);
+    color: #ffcccc;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(180deg, #120000, #000);
+    box-shadow: 0 0 30px #ff0000;
+}
+
+header h1 {
+    font-family: 'Nosifer', cursive;
+    font-size: 42px;
+    color: #ff0000;
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #800000;
+}
+
+header p {
+    color: #ff9999;
+    letter-spacing: 2px;
+}
+
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: rgba(30,0,0,0.6);
+    border-left: 5px solid #ff0000;
+    margin-bottom: 18px;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255,0,0,0.4);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(255,0,0,0.8);
+}
+
+.card h3 {
+    margin: 0;
+    color: #ff4d4d;
+}
+
+.card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    opacity: 0.5;
+    border-top: 1px solid #300;
+}
+
+.blood {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 12px;
+    background: linear-gradient(to bottom, #ff0000, transparent);
+    box-shadow: 0 5px 15px #ff0000;
+}
+</style>
+</head>
+
+<body>
+
+<div class="blood"></div>
+
+<header>
+    <h1>BRAMZS</h1>
+    <p>ANIME DEATH DATABASE</p>
+</header>
+
+<div class="container" id="list"></div>
+
+<footer>
+    © 2026 BRAMZS • Dark Blood Mode
+</footer>
+
+<script>
+const data = [
+    { nama:"Eren Yeager", anime:"Attack on Titan", sebab:"Dipenggal oleh Mikasa untuk menghentikan Rumbling" },
+    { nama:"Rengoku Kyojuro", anime:"Kimetsu no Yaiba", sebab:"Tewas setelah pertarungan sengit melawan Akaza" },
+    { nama:"Jiraiya", anime:"Naruto Shippuden", sebab:"Gugur di Amegakure demi masa depan dunia shinobi" },
+    { nama:"Satoru Gojo", anime:"Jujutsu Kaisen", sebab:"Dihabisi oleh Sukuna dalam duel mengerikan" },
+    { nama:"Kaneki Ken", anime:"Tokyo Ghoul", sebab:"Mengorbankan dirinya demi perdamaian manusia & ghoul" }
+];
+
+const list = document.getElementById("list");
+
+data.forEach(x => {
+    list.innerHTML += `
+        <div class="card">
+            <h3>${x.nama}</h3>
+            <p><b>Anime:</b> ${x.anime}</p>
+            <p><b>Sebab:</b> ${x.sebab}</p>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>
